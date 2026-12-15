@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>콩랩 kongLab | 콩PDF · 콩Search · 콩See</title>
-<meta name="description" content="Windows용 콩랩. 콩PDF로 PDF를 열고 정리하고, 콩Search로 파일명과 문서 본문을 찾고, 콩See로 그림·도면·3D 모델을 보세요.">
+<title>콩랩 kongLab | 콩PDF · 콩Search · 콩See · 콩Video</title>
+<meta name="description" content="Windows용 콩랩. 콩PDF로 PDF를 열고 정리하고, 콩Search로 파일명과 문서 본문을 찾고, 콩See로 그림·도면·3D 모델을 보고, 콩Video로 영상을 재생하세요.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='26' fill='%230e8f74'/><g fill='%23fff'><polygon points='25,22 41,22 41,78 25,78'/><polygon points='41,42 61,22 79,22 41,60'/><polygon points='58,43 82,78 64,78 47,54'/></g></svg>">
 <style>
   :root {
@@ -80,14 +80,14 @@
   .btn.primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
   .meta { margin-top: 14px; color: var(--muted); font-size: 14px; }
   .hero.wrap { padding-inline: 20px; }
-  .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; text-align: left; }
+  .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 20px; text-align: left; }
   .product { display: flex; flex-direction: column; padding: clamp(20px, 3vw, 32px); border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
   .product .product-type { margin: 0 0 6px; color: var(--muted); font-size: 14px; }
   .product h2 { font-size: clamp(24px, 3vw, 32px); }
   .product .product-copy { flex: 1; margin: 0 0 20px; }
   .product .actions { justify-content: flex-start; }
   .product .meta { margin-bottom: 0; min-height: 3.3em; }
-  #kongpdf, #kongsearch, #kongsee { scroll-margin-top: 20px; }
+  #kongpdf, #kongsearch, #kongsee, #kongvideo { scroll-margin-top: 20px; }
   @media (max-width: 680px) { .products { grid-template-columns: 1fr; } }
 
   /* 화면 */
@@ -158,6 +158,7 @@
       <a href="#kongpdf">콩PDF</a>
       <a href="#kongsearch">콩Search</a>
       <a href="#kongsee">콩See</a>
+      <a href="#kongvideo">콩Video</a>
     </nav>
   </div>
 </header>
@@ -165,7 +166,7 @@
 <main>
   <div class="wrap hero">
     <h1>콩랩</h1>
-    <p class="lead">콩랩은 문서 작업과 파일 검색에 드는 시간을 줄여 주는 Windows용 소프트웨어입니다. 콩PDF로 PDF를 정리하고, 콩Search로 필요한 파일과 문서 속 문장을 빠르게 찾을 수 있습니다. 콩See로는 그림, 도면, 3D 모델을 한 프로그램에서 열어 볼 수 있습니다.</p>
+    <p class="lead">콩랩은 문서 작업과 파일 검색에 드는 시간을 줄여 주는 Windows용 소프트웨어입니다. 콩PDF로 PDF를 정리하고, 콩Search로 필요한 파일과 문서 속 문장을 빠르게 찾을 수 있습니다. 콩See로는 그림, 도면, 3D 모델을 한 프로그램에서 열어 볼 수 있습니다. 콩Video로는 영상을 자막과 함께 재생합니다.</p>
     <div class="products">
       <article class="product">
         <p class="product-type">PDF 뷰어·편집</p>
@@ -196,6 +197,16 @@
           <a class="btn" href="#kongsee">제품 소개</a>
         </div>
         <p class="meta" id="kongsee-download-meta">버전 2.0.3 · Windows 10 · 11 (64비트) · 설치 파일</p>
+      </article>
+      <article class="product">
+        <p class="product-type">비디오 플레이어</p>
+        <h2>콩Video</h2>
+        <p class="product-copy">MP4, MKV, MOV, AVI, WMV, WebM 등의 영상을 재생합니다. SMI, SRT, VTT 자막을 함께 보여 주고, 재생 속도를 바꿀 수 있습니다.</p>
+        <div class="actions">
+          <a class="btn primary" id="kongvideo-download-top" href="https://github.com/danielyjart-dotcom/kongvideo-release/releases/download/v1.0.0/KongVideo_Setup_1.0.0.exe">콩Video 1.0.0 내려받기</a>
+          <a class="btn" href="#kongvideo">제품 소개</a>
+        </div>
+        <p class="meta" id="kongvideo-download-meta">버전 1.0.0 · Windows 10 · 11 (64비트) · 설치 파일</p>
       </article>
     </div>
   </div>
@@ -357,6 +368,51 @@
       </div>
     </div>
   </section>
+  <section class="alt" id="kongvideo">
+    <div class="wrap">
+      <h2>콩Video 제품 소개</h2>
+      <p class="sub">영상을 열면 바로 재생합니다.</p>
+      <div class="grid">
+        <div class="card"><h3>영상 재생</h3><p>MP4, MKV, MOV, AVI, WMV, WebM, TS 파일을 엽니다. 재생할 수 있는 코덱은 Windows에 설치된 것을 따릅니다. HEVC(H.265) 같은 코덱은 따로 설치해야 할 수 있습니다.</p></div>
+        <div class="card"><h3>자막</h3><p>SMI, SRT, VTT 자막을 보여 줍니다. 영상과 이름이 같은 자막은 저절로 붙고, 다른 자막은 골라서 엽니다.</p></div>
+        <div class="card"><h3>이동과 속도</h3><p>화살표 키로 10초씩 넘기고, 쉼표와 마침표 키로 한 장면씩 움직입니다. 재생 속도를 느리게 또는 빠르게 바꿉니다.</p></div>
+        <div class="card"><h3>이어서 보기</h3><p>같은 폴더의 다음 영상과 이전 영상으로 넘어갑니다. 영상 하나를 되풀이하거나 폴더를 이어서 재생합니다.</p></div>
+        <div class="card"><h3>화면</h3><p>전체 화면(F11 또는 두 번 누르기), 맞춤과 채우기, 어두운 화면과 밝은 화면을 지원합니다.</p></div>
+        <div class="card"><h3>여러 언어</h3><p>한국어, English, 日本語, 中文, Русский, العربية로 쓸 수 있습니다.</p></div>
+      </div>
+      <figure class="shot" style="margin-top:28px">
+        <a href="kongvideo.webp"><img src="kongvideo.webp" width="1350" height="894" alt="콩Video에서 영상을 재생하는 화면. 해 지는 산 풍경 위에 자막이 보이고, 아래에 재생 막대와 단추가 있다." loading="lazy"></a>
+        <figcaption>영상을 자막과 함께 재생합니다. 화면 속 영상은 직접 만든 견본입니다.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="kongvideo-install">
+    <div class="wrap">
+      <h2>콩Video 설치 파일</h2>
+      <p class="sub">설치 파일 하나로 설치하고, 이후에는 프로그램 안에서 업데이트합니다.</p>
+      <div class="download">
+        <div class="box">
+          <a class="btn primary" id="kongvideo-download" href="https://github.com/danielyjart-dotcom/kongvideo-release/releases/download/v1.0.0/KongVideo_Setup_1.0.0.exe">콩Video 1.0.0 내려받기</a>
+          <dl>
+            <dt>버전</dt><dd id="kongvideo-version">1.0.0</dd>
+            <dt>크기</dt><dd id="kongvideo-size">2.9MB</dd>
+            <dt>운영 체제</dt><dd>Windows 10, 11 (64비트)</dd>
+            <dt>SHA-256</dt><dd><code id="kongvideo-hash">ac0206facf655a05ac8f37a30fdcffbba33661169e39b69204fc70f847861f65</code></dd>
+          </dl>
+          <p style="margin:16px 0 0;font-size:14px"><a href="https://github.com/danielyjart-dotcom/kongvideo-release/releases">모든 버전 보기</a></p>
+        </div>
+        <div>
+          <p class="notice"><strong>설치할 때 Windows가 경고할 수 있습니다.</strong> 설치 파일에 코드 서명이 없어서 "Windows의 PC 보호" 창이 뜰 수 있습니다. 내려받은 파일의 SHA-256이 왼쪽 값과 같은지 확인한 뒤, "추가 정보" → "실행"을 눌러 설치합니다.</p>
+          <ol class="steps">
+            <li>기본으로는 관리자 권한 없이 내 계정에만 설치됩니다. 설치할 때 모든 사용자용 설치를 고를 수도 있습니다.</li>
+            <li>파일의 기본 프로그램을 바꾸지 않습니다. "연결 프로그램" 목록에 콩Video를 더하기만 합니다.</li>
+            <li>제거해도 내 영상과 자막 파일은 지워지지 않습니다.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
   <script>
     fetch('./update.json', {cache: 'no-store'})
       .then(function (response) { if (!response.ok) throw new Error('Update metadata unavailable'); return response.json(); })
@@ -381,8 +437,8 @@
   <div class="wrap">
     <p><strong>콩랩 kongLab</strong></p>
     <p>콩PDF는 PDF를 그리고 다루는 데 공개 라이브러리 PDFium을 씁니다. PDFium의 라이선스는 설치 폴더의 <code>pdfium-LICENSE.txt</code>에 들어 있습니다.</p>
-    <p>콩See가 함께 쓰는 공개 소프트웨어와 그 라이선스는 설치 폴더의 <code>NOTICE.txt</code>에 적혀 있습니다.</p>
-    <p><a href="https://github.com/danielyjart-dotcom/kongpdf-release/releases">콩PDF 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongtools/releases">콩Search 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongsee-release/releases">콩See 버전 기록</a></p>
+    <p>콩See와 콩Video가 함께 쓰는 공개 소프트웨어와 그 라이선스는 설치 폴더의 <code>NOTICE.txt</code>에 적혀 있습니다.</p>
+    <p><a href="https://github.com/danielyjart-dotcom/kongpdf-release/releases">콩PDF 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongtools/releases">콩Search 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongsee-release/releases">콩See 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongvideo-release/releases">콩Video 버전 기록</a></p>
   </div>
 </footer>
 
@@ -460,6 +516,44 @@
       }
       if (/^[0-9a-f]{64}$/.test(hash)) {
         setText('kongsee-hash', hash);
+      }
+    })
+    .catch(function () { /* 처음 그대로 둔다 */ });
+})();
+
+// 콩Video: 같은 방식으로 kongvideo-release의 버전 파일을 읽는다. 읽지 못하면 위에 적어 둔 1.0.0 그대로 둔다.
+(function () {
+  var FEED = 'https://raw.githubusercontent.com/danielyjart-dotcom/kongvideo-release/main/update.json';
+  var PREFIX = 'https://github.com/danielyjart-dotcom/kongvideo-release/releases/download/';
+  function setText(id, text) {
+    var el = document.getElementById(id);
+    if (el) { el.textContent = text; }
+  }
+  fetch(FEED, { cache: 'no-store' })
+    .then(function (response) {
+      if (!response.ok) { throw new Error('feed'); }
+      return response.json();
+    })
+    .then(function (feed) {
+      var version = String(feed.version || '');
+      var url = String(feed.url || '');
+      var hash = String(feed.sha256 || '').toLowerCase();
+      if (!/^\d+\.\d+\.\d+$/.test(version)) { return; }
+      if (url.indexOf(PREFIX) !== 0 || !/^[A-Za-z0-9._\/-]+\.exe$/.test(url.slice(PREFIX.length)) || url.indexOf('..') !== -1) { return; }
+      ['kongvideo-download-top', 'kongvideo-download'].forEach(function (id) {
+        var button = document.getElementById(id);
+        if (button) {
+          button.href = url;
+          button.textContent = '콩Video ' + version + ' 내려받기';
+        }
+      });
+      setText('kongvideo-version', version);
+      setText('kongvideo-download-meta', '버전 ' + version + ' · Windows 10 · 11 (64비트) · 설치 파일');
+      if (typeof feed.size === 'number' && feed.size > 0) {
+        setText('kongvideo-size', (feed.size / 1048576).toFixed(1) + 'MB');
+      }
+      if (/^[0-9a-f]{64}$/.test(hash)) {
+        setText('kongvideo-hash', hash);
       }
     })
     .catch(function () { /* 처음 그대로 둔다 */ });
