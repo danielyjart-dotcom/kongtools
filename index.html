@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>콩랩 kongLab | 콩PDF · 콩Search · 콩See · 콩Video</title>
-<meta name="description" content="Windows용 콩랩. 콩PDF로 PDF를 열고 정리하고, 콩Search로 파일명과 문서 본문을 찾고, 콩See로 그림·도면·3D 모델을 보고, 콩Video로 영상을 재생하세요.">
+<title>콩랩 kongLab | 콩PDF · 콩Search · 콩See · 콩Video · 콩Tube</title>
+<meta name="description" content="Windows용 콩랩. 콩PDF로 PDF를 열고 정리하고, 콩Search로 파일명과 문서 본문을 찾고, 콩See로 그림·도면·3D 모델을 보고, 콩Video로 영상을 재생하고, 콩Tube로 유튜브와 인스타그램의 공개 영상을 내려받으세요.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='26' fill='%230e8f74'/><g fill='%23fff'><polygon points='25,22 41,22 41,78 25,78'/><polygon points='41,42 61,22 79,22 41,60'/><polygon points='58,43 82,78 64,78 47,54'/></g></svg>">
 <style>
   :root {
@@ -87,7 +87,7 @@
   .product .product-copy { flex: 1; margin: 0 0 20px; }
   .product .actions { justify-content: flex-start; }
   .product .meta { margin-bottom: 0; min-height: 3.3em; }
-  #kongpdf, #kongsearch, #kongsee, #kongvideo { scroll-margin-top: 20px; }
+  #kongpdf, #kongsearch, #kongsee, #kongvideo, #kongtube { scroll-margin-top: 20px; }
   @media (max-width: 680px) { .products { grid-template-columns: 1fr; } }
 
   /* 화면 */
@@ -159,6 +159,7 @@
       <a href="#kongsearch">콩Search</a>
       <a href="#kongsee">콩See</a>
       <a href="#kongvideo">콩Video</a>
+      <a href="#kongtube">콩Tube</a>
     </nav>
   </div>
 </header>
@@ -166,7 +167,7 @@
 <main>
   <div class="wrap hero">
     <h1>콩랩</h1>
-    <p class="lead">콩랩은 문서 작업과 파일 검색에 드는 시간을 줄여 주는 Windows용 소프트웨어입니다. 콩PDF로 PDF를 정리하고, 콩Search로 필요한 파일과 문서 속 문장을 빠르게 찾을 수 있습니다. 콩See로는 그림, 도면, 3D 모델을 한 프로그램에서 열어 볼 수 있습니다. 콩Video로는 영상을 자막과 함께 재생합니다.</p>
+    <p class="lead">콩랩은 문서 작업과 파일 검색에 드는 시간을 줄여 주는 Windows용 소프트웨어입니다. 콩PDF로 PDF를 정리하고, 콩Search로 필요한 파일과 문서 속 문장을 빠르게 찾을 수 있습니다. 콩See로는 그림, 도면, 3D 모델을 한 프로그램에서 열어 볼 수 있습니다. 콩Video로는 영상을 자막과 함께 재생하고, 콩Tube로는 유튜브와 인스타그램의 공개 영상을 내려받습니다.</p>
     <div class="products">
       <article class="product">
         <p class="product-type">PDF 뷰어·편집</p>
@@ -207,6 +208,16 @@
           <a class="btn" href="#kongvideo">제품 소개</a>
         </div>
         <p class="meta" id="kongvideo-download-meta">버전 1.0.0 · Windows 10 · 11 (64비트) · 설치 파일</p>
+      </article>
+      <article class="product">
+        <p class="product-type">영상 내려받기</p>
+        <h2>콩Tube</h2>
+        <p class="product-copy">유튜브와 인스타그램의 영상 주소를 넣으면 내 PC에 파일로 저장합니다. 내 영상이거나 내려받도록 허락받은 영상에만 쓰세요.</p>
+        <div class="actions">
+          <a class="btn primary" id="kongtube-download-top" href="https://github.com/danielyjart-dotcom/kongtube-release/releases/download/v1.0.0/KongTube_Setup_1.0.0.exe">콩Tube 1.0.0 내려받기</a>
+          <a class="btn" href="#kongtube">제품 소개</a>
+        </div>
+        <p class="meta" id="kongtube-download-meta">버전 1.0.0 · Windows 10 · 11 (64비트) · 설치 파일</p>
       </article>
     </div>
   </div>
@@ -413,6 +424,54 @@
       </div>
     </div>
   </section>
+
+  <section class="alt" id="kongtube">
+    <div class="wrap">
+      <h2>콩Tube 제품 소개</h2>
+      <p class="sub">영상 주소를 붙여 넣고 내려받기를 누릅니다.</p>
+      <div class="grid">
+        <div class="card"><h3>유튜브</h3><p>영상, 쇼츠, 라이브 다시 보기의 주소를 받습니다. 한 번에 영상 하나씩이며, 재생 목록과 채널은 받지 않습니다.</p></div>
+        <div class="card"><h3>인스타그램</h3><p>공개된 릴스와 게시물의 영상을 받습니다. 게시물 하나에 영상이 여러 개이면 모두 받습니다.</p></div>
+        <div class="card"><h3>화질 고르기</h3><p>최고 화질, 1080p, 720p, 480p 가운데 고르거나 소리만 받습니다. 다시 압축하지 않고 원본 그대로 MP4에 담습니다.</p></div>
+        <div class="card"><h3>목록</h3><p>여러 주소를 넣으면 차례로 받습니다. 썸네일, 진행률, 남은 시간을 보여 주고 중간에 취소할 수 있습니다.</p></div>
+        <div class="card"><h3>콩Video로 재생</h3><p>다 받은 영상은 바로 재생합니다. 콩Video가 설치되어 있으면 콩Video로 엽니다.</p></div>
+        <div class="card"><h3>여러 언어</h3><p>한국어, English, 日本語, 中文, Русский, العربية로 쓸 수 있습니다.</p></div>
+      </div>
+      <figure class="shot" style="margin-top:28px">
+        <a href="kongtube.webp"><img src="kongtube.webp" width="1380" height="945" alt="콩Tube의 내려받기 목록. 영상 세 개가 썸네일과 함께 보이고, 하나는 다 받았고 하나는 받는 중이며 하나는 기다리고 있다." loading="lazy"></a>
+        <figcaption>목록에 넣은 영상을 차례로 받습니다. 화면 속 영상은 Blender 재단의 공개 영화입니다(CC BY).</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="kongtube-install">
+    <div class="wrap">
+      <h2>콩Tube 설치 파일</h2>
+      <p class="sub">설치한 뒤 처음 쓸 때 내려받기 엔진(yt-dlp, 약 24MB)을 공식 배포처에서 받습니다.</p>
+      <div class="download">
+        <div class="box">
+          <a class="btn primary" id="kongtube-download" href="https://github.com/danielyjart-dotcom/kongtube-release/releases/download/v1.0.0/KongTube_Setup_1.0.0.exe">콩Tube 1.0.0 내려받기</a>
+          <dl>
+            <dt>버전</dt><dd id="kongtube-version">1.0.0</dd>
+            <dt>크기</dt><dd id="kongtube-size">2.9MB</dd>
+            <dt>운영 체제</dt><dd>Windows 10, 11 (64비트)</dd>
+            <dt>SHA-256</dt><dd><code id="kongtube-hash">d5f3d9f17aefed693dde33fc9d34cbc54508407ac3ae25883bf4fd466e86dfc7</code></dd>
+          </dl>
+          <p style="margin:16px 0 0;font-size:14px"><a href="https://github.com/danielyjart-dotcom/kongtube-release/releases">모든 버전 보기</a></p>
+        </div>
+        <div>
+          <p class="notice"><strong>내 영상이거나 내려받도록 허락받은 영상만 받으세요.</strong> 각 사이트의 이용 약관과 저작권을 지킬 책임은 쓰는 사람에게 있습니다. 콩Tube는 YouTube, Instagram과 관계가 없는 독립 프로그램입니다.</p>
+          <p class="notice"><strong>설치할 때 Windows가 경고할 수 있습니다.</strong> 설치 파일에 코드 서명이 없어서 "Windows의 PC 보호" 창이 뜰 수 있습니다. 내려받은 파일의 SHA-256이 왼쪽 값과 같은지 확인한 뒤, "추가 정보" → "실행"을 눌러 설치합니다.</p>
+          <ol class="steps">
+            <li>기본으로는 관리자 권한 없이 내 계정에만 설치됩니다.</li>
+            <li>로그인이 필요한 영상, 비공개 영상, 보호된(DRM) 영상은 받지 않습니다.</li>
+            <li>사이트가 바뀌어 받아지지 않으면 프로그램의 "엔진 업데이트"를 누릅니다.</li>
+            <li>제거해도 내려받은 영상은 지워지지 않습니다.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
   <script>
     fetch('./update.json', {cache: 'no-store'})
       .then(function (response) { if (!response.ok) throw new Error('Update metadata unavailable'); return response.json(); })
@@ -437,8 +496,8 @@
   <div class="wrap">
     <p><strong>콩랩 kongLab</strong></p>
     <p>콩PDF는 PDF를 그리고 다루는 데 공개 라이브러리 PDFium을 씁니다. PDFium의 라이선스는 설치 폴더의 <code>pdfium-LICENSE.txt</code>에 들어 있습니다.</p>
-    <p>콩See와 콩Video가 함께 쓰는 공개 소프트웨어와 그 라이선스는 설치 폴더의 <code>NOTICE.txt</code>에 적혀 있습니다.</p>
-    <p><a href="https://github.com/danielyjart-dotcom/kongpdf-release/releases">콩PDF 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongtools/releases">콩Search 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongsee-release/releases">콩See 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongvideo-release/releases">콩Video 버전 기록</a></p>
+    <p>콩See, 콩Video, 콩Tube가 함께 쓰는 공개 소프트웨어와 그 라이선스는 설치 폴더의 <code>NOTICE.txt</code>에 적혀 있습니다.</p>
+    <p><a href="https://github.com/danielyjart-dotcom/kongpdf-release/releases">콩PDF 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongtools/releases">콩Search 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongsee-release/releases">콩See 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongvideo-release/releases">콩Video 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongtube-release/releases">콩Tube 버전 기록</a></p>
   </div>
 </footer>
 
@@ -554,6 +613,44 @@
       }
       if (/^[0-9a-f]{64}$/.test(hash)) {
         setText('kongvideo-hash', hash);
+      }
+    })
+    .catch(function () { /* 처음 그대로 둔다 */ });
+})();
+
+// 콩Tube: 같은 방식으로 kongtube-release의 버전 파일을 읽는다. 읽지 못하면 위에 적어 둔 1.0.0 그대로 둔다.
+(function () {
+  var FEED = 'https://raw.githubusercontent.com/danielyjart-dotcom/kongtube-release/main/update.json';
+  var PREFIX = 'https://github.com/danielyjart-dotcom/kongtube-release/releases/download/';
+  function setText(id, text) {
+    var el = document.getElementById(id);
+    if (el) { el.textContent = text; }
+  }
+  fetch(FEED, { cache: 'no-store' })
+    .then(function (response) {
+      if (!response.ok) { throw new Error('feed'); }
+      return response.json();
+    })
+    .then(function (feed) {
+      var version = String(feed.version || '');
+      var url = String(feed.url || '');
+      var hash = String(feed.sha256 || '').toLowerCase();
+      if (!/^\d+\.\d+\.\d+$/.test(version)) { return; }
+      if (url.indexOf(PREFIX) !== 0 || !/^[A-Za-z0-9._\/-]+\.exe$/.test(url.slice(PREFIX.length)) || url.indexOf('..') !== -1) { return; }
+      ['kongtube-download-top', 'kongtube-download'].forEach(function (id) {
+        var button = document.getElementById(id);
+        if (button) {
+          button.href = url;
+          button.textContent = '콩Tube ' + version + ' 내려받기';
+        }
+      });
+      setText('kongtube-version', version);
+      setText('kongtube-download-meta', '버전 ' + version + ' · Windows 10 · 11 (64비트) · 설치 파일');
+      if (typeof feed.size === 'number' && feed.size > 0) {
+        setText('kongtube-size', (feed.size / 1048576).toFixed(1) + 'MB');
+      }
+      if (/^[0-9a-f]{64}$/.test(hash)) {
+        setText('kongtube-hash', hash);
       }
     })
     .catch(function () { /* 처음 그대로 둔다 */ });
