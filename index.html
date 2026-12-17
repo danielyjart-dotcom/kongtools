@@ -209,10 +209,10 @@
         <h2>콩Video</h2>
         <p class="product-copy">MP4, MKV, MOV, AVI, WMV, WebM 등의 영상을 재생합니다. SMI, SRT, VTT 자막을 함께 보여 주고, 재생 속도를 바꿀 수 있습니다.</p>
         <div class="actions">
-          <a class="btn primary" id="kongvideo-download-top" href="https://github.com/danielyjart-dotcom/kongvideo-release/releases/download/v1.0.0/KongVideo_Setup_1.0.0.exe">콩Video 1.0.0 내려받기</a>
+          <a class="btn primary" id="kongvideo-download-top" href="https://github.com/danielyjart-dotcom/kongvideo-release/releases/download/v1.0.1/KongVideo_Setup_1.0.1.exe">콩Video 1.0.1 내려받기</a>
           <a class="btn" href="#kongvideo">제품 소개</a>
         </div>
-        <p class="meta" id="kongvideo-download-meta">버전 1.0.0 · Windows 10 · 11 (64비트) · 설치 파일</p>
+        <p class="meta" id="kongvideo-download-meta">버전 1.0.1 · Windows 10 · 11 (64비트) · 설치 파일</p>
       </article>
       <article class="product">
         <p class="product-type">영상 내려받기</p>
@@ -403,7 +403,7 @@
         <div class="card"><h3>자막</h3><p>SMI, SRT, VTT 자막을 보여 줍니다. 영상과 이름이 같은 자막은 저절로 붙고, 다른 자막은 골라서 엽니다.</p></div>
         <div class="card"><h3>이동과 속도</h3><p>화살표 키로 10초씩 넘기고, 쉼표와 마침표 키로 한 장면씩 움직입니다. 재생 속도를 느리게 또는 빠르게 바꿉니다.</p></div>
         <div class="card"><h3>이어서 보기</h3><p>같은 폴더의 다음 영상과 이전 영상으로 넘어갑니다. 영상 하나를 되풀이하거나 폴더를 이어서 재생합니다.</p></div>
-        <div class="card"><h3>화면</h3><p>전체 화면(F11 또는 두 번 누르기), 맞춤과 채우기, 어두운 화면과 밝은 화면을 지원합니다.</p></div>
+        <div class="card"><h3>화면</h3><p>전체 화면(F11 또는 두 번 누르기), 맞춤과 채우기, 어두운 화면과 밝은 화면을 지원합니다. 전체 화면에서는 마우스를 아래쪽에 올릴 때만 재생 막대가 영상 위에 반투명하게 나타납니다.</p></div>
         <div class="card"><h3>여러 언어</h3><p>한국어, English, 日本語, 中文, Русский, العربية로 쓸 수 있습니다.</p></div>
       </div>
       <figure class="shot" style="margin-top:28px">
@@ -419,12 +419,12 @@
       <p class="sub">설치 파일 하나로 설치하고, 이후에는 프로그램 안에서 업데이트합니다.</p>
       <div class="download">
         <div class="box">
-          <a class="btn primary" id="kongvideo-download" href="https://github.com/danielyjart-dotcom/kongvideo-release/releases/download/v1.0.0/KongVideo_Setup_1.0.0.exe">콩Video 1.0.0 내려받기</a>
+          <a class="btn primary" id="kongvideo-download" href="https://github.com/danielyjart-dotcom/kongvideo-release/releases/download/v1.0.1/KongVideo_Setup_1.0.1.exe">콩Video 1.0.1 내려받기</a>
           <dl>
-            <dt>버전</dt><dd id="kongvideo-version">1.0.0</dd>
+            <dt>버전</dt><dd id="kongvideo-version">1.0.1</dd>
             <dt>크기</dt><dd id="kongvideo-size">2.9MB</dd>
             <dt>운영 체제</dt><dd>Windows 10, 11 (64비트)</dd>
-            <dt>SHA-256</dt><dd><code id="kongvideo-hash">ac0206facf655a05ac8f37a30fdcffbba33661169e39b69204fc70f847861f65</code></dd>
+            <dt>SHA-256</dt><dd><code id="kongvideo-hash">b3d696a08887ae1399b26d5b54dd5fb2b722c3ab3eb20e4d73ddcd51bad51627</code></dd>
           </dl>
           <p style="margin:16px 0 0;font-size:14px"><a href="https://github.com/danielyjart-dotcom/kongvideo-release/releases">모든 버전 보기</a></p>
         </div>
@@ -644,7 +644,7 @@
     .catch(function () { /* 처음 그대로 둔다 */ });
 })();
 
-// 콩Video: 같은 방식으로 kongvideo-release의 버전 파일을 읽는다. 읽지 못하면 위에 적어 둔 1.0.0 그대로 둔다.
+// 콩Video: 같은 방식으로 kongvideo-release의 버전 파일을 읽는다. 읽지 못하면 위에 적어 둔 1.0.1 그대로 둔다.
 (function () {
   var FEED = 'https://raw.githubusercontent.com/danielyjart-dotcom/kongvideo-release/main/update.json';
   var PREFIX = 'https://github.com/danielyjart-dotcom/kongvideo-release/releases/download/';
