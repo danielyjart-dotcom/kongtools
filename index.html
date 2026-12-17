@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>콩랩 kongLab | 콩PDF · 콩Search · 콩See · 콩Video · 콩Tube · 콩Case</title>
-<meta name="description" content="Windows용 콩랩. 콩PDF로 PDF를 열고 정리하고, 콩Search로 파일명과 문서 본문을 찾고, 콩See로 그림·도면·3D 모델을 보고, 콩Video로 영상을 재생하고, 콩Tube로 유튜브와 인스타그램의 공개 영상을 내려받고, 콩Case로 KiCad 기판에 맞는 케이스를 만드세요.">
+<title>콩랩 kongLab | 콩PDF · 콩Search · 콩See · 콩Video · 콩Tube · 콩Case · 콩MD</title>
+<meta name="description" content="Windows용 콩랩. 콩PDF로 PDF를 열고 정리하고, 콩Search로 파일명과 문서 본문을 찾고, 콩See로 그림·도면·3D 모델을 보고, 콩Video로 영상을 재생하고, 콩Tube로 유튜브와 인스타그램의 공개 영상을 내려받고, 콩Case로 KiCad 기판에 맞는 케이스를 만들고, 콩MD로 마크다운 문서를 쓰세요.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='26' fill='%230e8f74'/><g fill='%23fff'><polygon points='25,22 41,22 41,78 25,78'/><polygon points='41,42 61,22 79,22 41,60'/><polygon points='58,43 82,78 64,78 47,54'/></g></svg>">
 <style>
   :root {
@@ -87,7 +87,7 @@
   .product .product-copy { flex: 1; margin: 0 0 20px; }
   .product .actions { justify-content: flex-start; }
   .product .meta { margin-bottom: 0; min-height: 3.3em; }
-  #kongpdf, #kongsearch, #kongsee, #kongvideo, #kongtube, #kongcase { scroll-margin-top: 20px; }
+  #kongpdf, #kongsearch, #kongsee, #kongvideo, #kongtube, #kongcase, #kongmd { scroll-margin-top: 20px; }
   @media (max-width: 680px) { .products { grid-template-columns: 1fr; } }
 
   /* 화면 */
@@ -165,6 +165,7 @@
       <a href="#kongvideo">콩Video</a>
       <a href="#kongtube">콩Tube</a>
       <a href="#kongcase">콩Case</a>
+      <a href="#kongmd">콩MD</a>
     </nav>
   </div>
 </header>
@@ -172,7 +173,7 @@
 <main>
   <div class="wrap hero">
     <h1>콩랩</h1>
-    <p class="lead">콩랩은 문서 작업과 파일 검색에 드는 시간을 줄여 주는 Windows용 소프트웨어입니다. 콩PDF로 PDF를 정리하고, 콩Search로 필요한 파일과 문서 속 문장을 빠르게 찾을 수 있습니다. 콩See로는 그림, 도면, 3D 모델을 한 프로그램에서 열어 볼 수 있습니다. 콩Video로는 영상을 자막과 함께 재생하고, 콩Tube로는 유튜브와 인스타그램의 공개 영상을 내려받습니다. 콩Case로는 KiCad 기판에 맞는 3D 프린터용 케이스를 만듭니다.</p>
+    <p class="lead">콩랩은 문서 작업과 파일 검색에 드는 시간을 줄여 주는 Windows용 소프트웨어입니다. 콩PDF로 PDF를 정리하고, 콩Search로 필요한 파일과 문서 속 문장을 빠르게 찾을 수 있습니다. 콩See로는 그림, 도면, 3D 모델을 한 프로그램에서 열어 볼 수 있습니다. 콩Video로는 영상을 자막과 함께 재생하고, 콩Tube로는 유튜브와 인스타그램의 공개 영상을 내려받습니다. 콩Case로는 KiCad 기판에 맞는 3D 프린터용 케이스를 만들고, 콩MD로는 마크다운 문서를 쓰는 그대로 보면서 편집합니다.</p>
     <div class="products">
       <article class="product">
         <p class="product-type">PDF 뷰어·편집</p>
@@ -233,6 +234,16 @@
           <a class="btn" href="#kongcase">제품 소개</a>
         </div>
         <p class="meta" id="kongcase-download-meta">버전 1.2.3 · Windows 10 · 11 (64비트) · 설치 파일</p>
+      </article>
+      <article class="product">
+        <p class="product-type">마크다운 뷰어·편집</p>
+        <h2>콩MD</h2>
+        <p class="product-copy">마크다운 문서를 쓰는 그대로 보면서 편집합니다. 기호는 커서가 닿을 때만 나타나고, HTML과 PDF로 내보낼 수 있습니다.</p>
+        <div class="actions">
+          <a class="btn primary" id="kongmd-download-top" href="https://github.com/danielyjart-dotcom/kongmd-release/releases/download/v1.0.0/KongMD_Setup_1.0.0.exe">콩MD 1.0.0 내려받기</a>
+          <a class="btn" href="#kongmd">제품 소개</a>
+        </div>
+        <p class="meta" id="kongmd-download-meta">버전 1.0.0 · Windows 10 · 11 (64비트) · 설치 파일</p>
       </article>
     </div>
   </div>
@@ -536,6 +547,55 @@
       </div>
     </div>
   </section>
+
+  <section class="alt" id="kongmd">
+    <div class="wrap">
+      <h2>콩MD 제품 소개</h2>
+      <p class="sub">편집 화면과 미리 보기를 나누지 않고 한 화면에서 씁니다.</p>
+      <div class="grid">
+        <div class="card"><h3>쓰는 그대로 보기</h3><p>제목, 굵게, 링크가 바로 모양을 갖춥니다. <code>**</code> 같은 기호는 커서가 닿을 때만 나타납니다.</p></div>
+        <div class="card"><h3>표와 목록</h3><p>표는 칸에서 바로 고칩니다. 목록은 엔터를 누르면 이어지고, 할 일은 네모를 눌러 표시합니다.</p></div>
+        <div class="card"><h3>코드</h3><p>코드 블록을 언어에 맞게 색으로 구분합니다. <code>Ctrl+/</code>로 문서 전체를 소스로 볼 수도 있습니다.</p></div>
+        <div class="card"><h3>찾아가기</h3><p>옆 막대에 목차와 같은 폴더의 파일이 나옵니다. 찾기와 바꾸기도 있습니다.</p></div>
+        <div class="card"><h3>내보내기</h3><p>HTML과 PDF로 저장합니다. PDF는 Windows의 "Microsoft Print to PDF"로 만듭니다.</p></div>
+        <div class="card"><h3>글 지키기</h3><p>저장하지 못하고 꺼진 글을 다음에 열 때 되살립니다. 다른 프로그램이 파일을 바꾸면 알려 줍니다.</p></div>
+        <div class="card"><h3>여러 언어</h3><p>한국어, English, 日本語, 中文, Русский, العربية로 쓸 수 있습니다.</p></div>
+      </div>
+      <figure class="shot" style="margin-top:28px">
+        <a href="kongmd.webp"><img src="kongmd.webp" width="1380" height="989" alt="콩MD의 편집 화면. 왼쪽에 목차가 있고, 오른쪽 문서에 제목, 글자 서식, 목록, 할 일이 모양을 갖춰 보인다. 커서가 닿은 굵은 글자에만 별표 기호가 보인다." loading="lazy"></a>
+        <figcaption>커서가 닿은 굵은 글자에만 기호가 보이는 화면입니다.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="kongmd-install">
+    <div class="wrap">
+      <h2>콩MD 설치 파일</h2>
+      <p class="sub">글은 내 PC에만 있습니다. 콩MD는 인터넷에 접속하지 않습니다.</p>
+      <div class="download">
+        <div class="box">
+          <a class="btn primary" id="kongmd-download" href="https://github.com/danielyjart-dotcom/kongmd-release/releases/download/v1.0.0/KongMD_Setup_1.0.0.exe">콩MD 1.0.0 내려받기</a>
+          <dl>
+            <dt>버전</dt><dd id="kongmd-version">1.0.0</dd>
+            <dt>크기</dt><dd id="kongmd-size">3.0MB</dd>
+            <dt>운영 체제</dt><dd>Windows 10, 11 (64비트)</dd>
+            <dt>SHA-256</dt><dd><code id="kongmd-hash">7862c81f4ff44052ab6d6535b0b94fd4d554b6f69698858da7a5151ae7da782d</code></dd>
+          </dl>
+          <p style="margin:16px 0 0;font-size:14px"><a href="https://github.com/danielyjart-dotcom/kongmd-release/releases">모든 버전 보기</a></p>
+        </div>
+        <div>
+          <p class="notice"><strong>그리지 않는 것이 있습니다.</strong> 수식, Mermaid, HTML 블록은 글자 그대로 보여 줍니다. 인터넷 그림은 불러오지 않고 자리만 표시합니다.</p>
+          <p class="notice"><strong>설치할 때 Windows가 경고할 수 있습니다.</strong> 설치 파일에 코드 서명이 없어서 "Windows의 PC 보호" 창이 뜰 수 있습니다. 내려받은 파일의 SHA-256이 왼쪽 값과 같은지 확인한 뒤, "추가 정보" → "실행"을 눌러 설치합니다.</p>
+          <ol class="steps">
+            <li>기본으로는 관리자 권한 없이 내 계정에만 설치됩니다.</li>
+            <li>마크다운 파일의 "연결 프로그램" 목록에 들어가고, 지금 쓰는 기본 앱은 바꾸지 않습니다.</li>
+            <li>제거해도 내가 쓴 문서는 지워지지 않습니다.</li>
+            <li>Windows 11에서 확인했습니다. Windows 10에서는 아직 확인하지 않았습니다.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
   <script>
     fetch('./update.json', {cache: 'no-store'})
       .then(function (response) { if (!response.ok) throw new Error('Update metadata unavailable'); return response.json(); })
@@ -560,8 +620,8 @@
   <div class="wrap">
     <p><strong>콩랩 kongLab</strong></p>
     <p>콩PDF는 PDF를 그리고 다루는 데 공개 라이브러리 PDFium을 씁니다. PDFium의 라이선스는 설치 폴더의 <code>pdfium-LICENSE.txt</code>에 들어 있습니다.</p>
-    <p>콩See, 콩Video, 콩Tube, 콩Case가 함께 쓰는 공개 소프트웨어와 그 라이선스는 설치 폴더의 <code>NOTICE.txt</code>에 적혀 있습니다.</p>
-    <p><a href="https://github.com/danielyjart-dotcom/kongpdf-release/releases">콩PDF 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongtools/releases">콩Search 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongsee-release/releases">콩See 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongvideo-release/releases">콩Video 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongtube-release/releases">콩Tube 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongcase-release/releases">콩Case 버전 기록</a></p>
+    <p>콩See, 콩Video, 콩Tube, 콩Case, 콩MD가 함께 쓰는 공개 소프트웨어와 그 라이선스는 설치 폴더의 <code>NOTICE.txt</code>에 적혀 있습니다.</p>
+    <p><a href="https://github.com/danielyjart-dotcom/kongpdf-release/releases">콩PDF 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongtools/releases">콩Search 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongsee-release/releases">콩See 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongvideo-release/releases">콩Video 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongtube-release/releases">콩Tube 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongcase-release/releases">콩Case 버전 기록</a> · <a href="https://github.com/danielyjart-dotcom/kongmd-release/releases">콩MD 버전 기록</a></p>
   </div>
 </footer>
 
@@ -753,6 +813,44 @@
       }
       if (/^[0-9a-f]{64}$/.test(hash)) {
         setText('kongcase-hash', hash);
+      }
+    })
+    .catch(function () { /* 처음 그대로 둔다 */ });
+})();
+
+// 콩MD: 같은 방식으로 kongmd-release의 버전 파일을 읽는다. 읽지 못하면 위에 적어 둔 1.0.0 그대로 둔다.
+(function () {
+  var FEED = 'https://raw.githubusercontent.com/danielyjart-dotcom/kongmd-release/main/update.json';
+  var PREFIX = 'https://github.com/danielyjart-dotcom/kongmd-release/releases/download/';
+  function setText(id, text) {
+    var el = document.getElementById(id);
+    if (el) { el.textContent = text; }
+  }
+  fetch(FEED, { cache: 'no-store' })
+    .then(function (response) {
+      if (!response.ok) { throw new Error('feed'); }
+      return response.json();
+    })
+    .then(function (feed) {
+      var version = String(feed.version || '');
+      var url = String(feed.url || '');
+      var hash = String(feed.sha256 || '').toLowerCase();
+      if (!/^\d+\.\d+\.\d+$/.test(version)) { return; }
+      if (url.indexOf(PREFIX) !== 0 || !/^[A-Za-z0-9._\/-]+\.exe$/.test(url.slice(PREFIX.length)) || url.indexOf('..') !== -1) { return; }
+      ['kongmd-download-top', 'kongmd-download'].forEach(function (id) {
+        var button = document.getElementById(id);
+        if (button) {
+          button.href = url;
+          button.textContent = '콩MD ' + version + ' 내려받기';
+        }
+      });
+      setText('kongmd-version', version);
+      setText('kongmd-download-meta', '버전 ' + version + ' · Windows 10 · 11 (64비트) · 설치 파일');
+      if (typeof feed.size === 'number' && feed.size > 0) {
+        setText('kongmd-size', (feed.size / 1048576).toFixed(1) + 'MB');
+      }
+      if (/^[0-9a-f]{64}$/.test(hash)) {
+        setText('kongmd-hash', hash);
       }
     })
     .catch(function () { /* 처음 그대로 둔다 */ });
